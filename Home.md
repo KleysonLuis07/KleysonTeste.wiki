@@ -40,12 +40,15 @@ Atualmente não existe uma forma muito eficaz para manter o cadastro de medicame
 - Todos campos obrigatório
 - Exibir botão "OK" para finalizar o cadastro
 - Verificar se existem possíveis nomes similares do medicamento cadastrado e emitir mensagem "Medicamento com nome similar já cadastrado"
+
 ## Cenários
+
 >**Cenário 1: Acessar módulo**
 >>DADO que seja um perfil com permissões para acessar o módulo de cadastro<br/>
 QUANDO acessar o menu "Medicamento"<br/>
 E clicar na opção Cadastrar medicamento
 ENTÃO apresentar opção Cadastrar medicamento<br/>
+
 >**Cenário 2: Acessar módulo**
 >>DADO que seja um perfil sem permissões para acessar o módulo de cadastro<br/>
 QUANDO acessar o menu "Medicamento"<br/>
@@ -55,10 +58,12 @@ ENTÃO não apresentar opção Cadastrar medicamento, apenas consular os atuais<
 >>DADO que seja um perfil com permissões para acessar o módulo de cadastro<br/>
 QUANDO opção Cadastrar medicamento<br/>
 ENTÃO apresentar poup com campos para preenchimento do cadastro<br/>
+
 >**Cenário 4: Cadastrar medicamento sem erro**
 >>DADO que seja um perfil com permissões para acessar o módulo de cadastro<br/>
 QUANDO preencher os campos de forma correta<br/>
 ENTÃO apresentar mensagem de sucesso ao finalizar o cadastro<br/>
+
 >**Cenário 5: Cadastrar medicamento com erro**
 >>DADO que seja um perfil com permissões para acessar o módulo de cadastro<br/>
 QUANDO preencher os campos de forma incorreta ou deixar de preencher algum<br/>
