@@ -9,8 +9,10 @@ Atualmente não existe uma forma muito eficaz para manter o cadastro de medicame
 ><b>DADO</b> eu como técnico<br>
 ><b>QUANDO</b> acessar o Módulo de Medicamentos  opção “Cadastro”<br>
 ><b>ENTAO</b> desejo cadastrar medicamento.<br>
+
 ## Protótipo lista de medicamentos
 ![image](uploads/99dda78ef94b9fca2894bfe123ad0a20/image.png)
+
 ## Regras Lista de medicamentos
 - Exibir colunas contendo os registros dos medicamentos: ID, Princípio ativo, Nome comercial do medicamento, Concentração, Unidade, Apresentação, Administração, Controlado, AÇÕES;
 - Permitir Filtrar por algum dos registros com auto complemento;
