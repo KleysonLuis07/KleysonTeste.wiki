@@ -11,7 +11,8 @@ Atualmente não existe uma forma muito eficaz para manter o cadastro de medicame
 ><b>ENTAO</b> desejo cadastrar medicamento.<br>
 
 ## Protótipo lista de medicamentos
-![image](uploads/99dda78ef94b9fca2894bfe123ad0a20/image.png)
+![image](https://github.com/KleysonLuis07/KleysonTeste/assets/173061977/c93925af-ca31-4eaa-9c01-37ed349f4644)
+
 
 ## Regras Lista de medicamentos
 - Exibir colunas contendo os registros dos medicamentos: ID, Princípio ativo, Nome comercial do medicamento, Concentração, Unidade, Apresentação, Administração, Controlado, AÇÕES;
@@ -21,7 +22,9 @@ Atualmente não existe uma forma muito eficaz para manter o cadastro de medicame
 - Exibir paginação de 50 em 50 registros.
 - Exibir botão "Cadastrar medicamento"
 ## Protótipo cadastro de medicamentos
-![image](uploads/383ae49c6ff25e614af6049f2b4077a0/image.png)
+
+![image](https://github.com/KleysonLuis07/KleysonTeste/assets/173061977/98be8684-d4bd-4dce-8564-7045441a5a03)
+
 ## Regras Cadastro de medicamentos
 
 - Exibir popup para cadastro
